@@ -1,0 +1,16 @@
+{
+  "id": "curse-of-astarok",
+  "title": "CURSE OF ASTAROK",
+  "author": "Press Play On Tape",
+  "version": "1.0.0",
+  "description": "The town of Griford is cursed. Buy helmets, potions and runes in its shops, then fight your way down through AstaroK's castle, casting runes for 'poker' hands to beat its monsters.",
+  "genre": "RPG",
+  "cartImage": "docs/cart.png",
+  "buttons": [
+    {"control": "D-pad", "action": "Walk / choose"},
+    {"control": "UP", "action": "Enter a doorway / jump"},
+    {"control": "A", "action": "Talk / cast the runes / confirm"},
+    {"control": "B", "action": "Inventory and statistics / back"},
+    {"control": "START", "action": "Hold 3 s: back to the game menu"}
+  ]
+}

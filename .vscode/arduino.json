@@ -1,0 +1,8 @@
+{
+    "board": "arduboy-homemade:avr:arduboy-homemade",
+    "sketch": "Curse/Curse.ino",
+    "output": "../build",
+    "port": "/dev/tty.usbmodem14101",
+    "programmer": "AVR ISP",
+    "configuration": "based_on=promicro_alt,boot=cathy3k,core=arduboy-core,display=ssd1306,flashselect=rx,contrast=normal"
+}
